@@ -1,4 +1,4 @@
-# Multi-Model Mango Disease Classification & Explainable AI
+# Multi-Model Plant Disease Classification & Explainable AI
 
 This repository contains the training, evaluation, and Explainable AI (XAI) used for our 22-class plant disease classification study, including both standard-resolution experiments and high-resolution (`1024×1024`) FP16 mixed-precision runs.
 
